@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.log
+.mypy_cache/
+.pytest_cache/
+
+# Environments
+venv/
+.env
+
+# Editors/IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
+# Databases
+*.sqlite3
+travel.db
